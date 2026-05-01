@@ -28,4 +28,14 @@ public class Customer {
     public Set<Order> getOrders() {
         return orders;
     }
+
+    @Override
+    public String toString() {
+        return "Customer{" +
+                "id=" + id +
+                ", name='" + name + '\'' +
+                ", level=" + level +
+                ", orders=" + orders +
+                '}';
+    }
 }
